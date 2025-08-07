@@ -1,0 +1,12 @@
+{
+  "name": "LinkedIn Stats",
+  "description": "Stat extension",
+  "version": "1.0",
+  "manifest_version": 3,
+  "content_scripts": [
+    {
+        "js": ["scripts.js"],
+        "matches": ["www.linkedin.com/jobs"]
+    }
+  ]
+}
